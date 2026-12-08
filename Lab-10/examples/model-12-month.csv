@@ -1,0 +1,34 @@
+12-month model: Sakhli (the course's invented example),,,,,,,,,,,,,
+"Fill in the yellow cells only. Everything else is a formula. Label every input: observed, decided or guessed.",,,,,,,,,,,,,
+Input,Value,Label,"If observed: how many, and when. If guessed: why this number",Worst value you could plausibly see,LTV to CAC if only this changes,,,,,,,,
+REACH: new people reached each month,10,decided,What 30 hours of visits and calls reached in the field weeks: 10 hosts given a working link,,,,,,,,,,
+"Cost to reach one person, GEL (hours x your hourly rate, plus cash, divided by people reached)",59,observed,"590 GEL (30 h x 15 GEL, 120 travel, 20 cards) for 10 hosts, field weeks",104,1.38,,,,,,,,
+ACTIVATE: share of people reached who become active,0.5,observed,5 of 10 hosts with a link became active,,,,,,,,,,
+PAY: share of active users who pay,0.4,guessed,Nobody has been asked to pay. 2 in 5 is our hope,0.2,1.22,,,,,,,,
+"PRICE: what one paying customer pays per month, GEL",40,decided,Pro plan. No host has paid it,,,,,,,,,,
+"Cost to serve one paying customer per month, GEL",4,guessed,"Model calls, email, and about ten minutes of our time per host per month",,,,,,,,,,
+LEAVE: share of paying customers who leave each month,0.05,guessed,1 in 20 sounded reasonable. Our product is weeks old,0.32,0.38,,,,,,,,
+One customer,,,,,,,,,,,,,
+"Margin per customer per month, GEL (price minus cost to serve)",36,,,,,,,,,,,,
+Average months a customer stays (1 divided by LEAVE),20,,,,,,,,,,,,
+"Lifetime value, GEL (margin x months)",720,,,,,,,,,,,,
+"Cost to get one paying customer, GEL (CAC)",295,,,,,,,,,,,,
+LTV to CAC,2.44,,,,,,,,,,,,
+Payback: months until a customer repays what they cost,8.19,,,,,,,,,,,,
+Kill assumption,,,,,,,,,,,,,
+The business fails if:,"Hosts stop paying when the season ends (the LEAVE row at 32 percent a month, not 5).",,,,,,,,,,,,
+We will know by:,"The annual-plan deposit test in 04-gtm/pricing-test.md, then the first spring renewal.",,,,,,,,,,,,
+Who finds out (initials):,NK,,,,,,,,,,,,
+Month,1,2,3,4,5,6,7,8,9,10,11,12,Year
+REACH: people reached,10,10,10,10,10,10,10,10,10,10,10,10,120
+ACTIVATE: new active users,5,5,5,5,5,5,5,5,5,5,5,5,60
+PAY: new paying customers,2,2,2,2,2,2,2,2,2,2,2,2,24
+Paying customers at the start of the month,0,2,3.9,5.71,7.42,9.05,10.6,12.07,13.46,14.79,16.05,17.25,
+LEAVE: customers who leave,0,0.1,0.2,0.29,0.37,0.45,0.53,0.6,0.67,0.74,0.8,0.86,5.61
+Paying customers at the end of the month,2,3.9,5.71,7.42,9.05,10.6,12.07,13.46,14.79,16.05,17.25,18.39,
+"PRICE: revenue, GEL",80,156,228.2,296.79,361.95,423.85,482.66,538.53,591.6,642.02,689.92,735.42,5226.95
+"Cost to serve, GEL",8,15.6,22.82,29.68,36.2,42.39,48.27,53.85,59.16,64.2,68.99,73.54,522.69
+"Spent on reaching people, GEL",590,590,590,590,590,590,590,590,590,590,590,590,7080
+"Net for the month, GEL",-518,-449.6,-384.62,-322.89,-264.24,-208.53,-155.61,-105.33,-57.56,-12.18,30.93,71.88,-2375.75
+"Running total, GEL",-518,-967.6,-1352.22,-1675.11,-1939.35,-2147.89,-2303.49,-2408.82,-2466.38,-2478.56,-2447.63,-2375.75,
+"Reading it: the Running total row is cash plus your own hours at the rate you chose. If it never turns upward, find the input that would change that.",,,,,,,,,,,,,
